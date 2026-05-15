@@ -1,0 +1,5 @@
+# Pipeline completo
+python main.py
+
+# Interface web interativa
+streamlit run streamlit_app.py
